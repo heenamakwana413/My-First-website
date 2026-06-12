@@ -1,0 +1,368 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+
+body {
+    color: black;
+}
+
+header {
+    background: rgb(255, 255, 255);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 2px solid black;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 5px;
+    margin: 15px;
+}
+
+.left-side {
+    width: 50%;
+}
+
+.left-side img {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    object-fit: cover;
+}
+
+.right-side {
+    width: 50%;
+    text-align: end;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.right-side a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url('https://media.istockphoto.com/id/1485939448/photo/data-processing-digital-technology-software-development-concept-computer-programmer-software.jpg?s=612x612&w=0&k=20&c=AMaqBgU79i_uPbJmGzoO9b_RoLwYpGwCaJsnTAsNPaY=');
+    background-size: cover;
+    background-position: center;
+    padding: 60px;
+    color: black;
+    height: 90vh;
+    margin-top: 30px;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-content h2 {
+    font-size: 38px;
+    font-weight: bold;
+}
+.hero-content span{
+    color: blue;
+}
+
+.hero-content h6 {
+    font-size: 75px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+.services{
+    display: grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap: 30px;
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-card{
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover{
+    transform: translateY(-5px);
+}
+
+.service-card img{
+    width: 80px;   
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.service-card h3{
+    margin: 10px 0;
+    font-size: 20px;
+    color: #333;
+    font-weight: bolder;
+}
+
+.service-card p{
+    font-size: 15px;
+    color: #323131;
+    line-height: 1.6;
+}
+
+.arrow{
+    display: block;
+    margin-top: 15px;
+    font-size: 22px;
+    color: #66a6ff;
+    text-decoration: none;
+}
+
+.clients-section{
+    background: linear-gradient(to right,white,yellow);
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clients-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    /* max-width: 0px; */
+}
+
+.clients-container img{
+    max-height: 80px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.clients-container img:hover{
+    transform: scale(1.6);
+}
+
+.work-models{
+    padding: 60px 20px;
+}
+
+.work-models h2{
+    margin-bottom: 40px;
+    font-size: 38px;
+    color: #14213d;
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.cardd{
+    background: #fff;
+    width: 30%;
+    min-width: 280px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-content{
+    padding: 25px;
+    text-align: left;
+    
+}
+.card-content:hover{
+    transform: translateY(50px);
+} 
+
+.cardd h3{
+ font-size: 20px;
+ color: #14213d;
+ margin-bottom: 10px;   
+}
+
+.cardd hr{
+    border: none;
+    height: 3px;
+    margin: 8px 0 15px;
+    width: 50%;
+    border-radius: 3px;
+}
+
+.cardd p{
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* content-button */
+.contact-btn{
+    display: block;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.3 ease;
+}
+.contact-btn:hover{
+    transform: scale(1.2);
+}
+
+/* different colors for each card */
+.green hr{background: #28a745;}
+.orange hr{background: #ff9800;}
+.red hr{background: #f44336;}
+
+.green .contact-btn{background: #28a745;}
+.orange .contact-btn{background: #ff9800;}
+.red .contact-btn{background: #f44336;}
+
+footer {
+    background-color: peachpuff;
+    color: #000000;
+    padding: 20px 0;
+    border: 2px solid black;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.footer-left img {
+    height: 140px;
+    object-fit: cover;    
+    margin-bottom: 10px;
+}
+
+.footer-left p {
+    font-size: 14px;
+    margin: 0;
+    color: #000000;
+}
+
+.footer-right a {
+    color: #000000;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+    transition: color 0.3s ease;
+}
+
+.footer-right a:hover {
+    color: #42a5f5;
+    
+}
+
+/* footer */
+@media (max-width: 300px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-right {
+        margin-top:10px;
+    }
+
+    .footer-right a {
+        margin: 0 10px;
+    }
+}
+
+/* Responsive */
+@media (max-width:900px) {
+    .cards{
+        flex-direction: column;
+        align-items: center;
+    }
+    .cardd{
+        width: 90%;
+    }
+}
+
+@media (max-width:1200px){
+    .container{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width:768px){
+    .right-side{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-content h6{
+        font-size: 50px;
+    }
+}
+
+@media (max-width:480px){
+    header{
+        height: auto;
+        padding: 10px;
+    }
+    .hero-section{
+        padding: 20ps;
+        height: auto;
+    }
+    .hero-content h6{
+        font-size: 32ps;
+    }
+}
+@media (max-width: 300px) {
+    .hero-content h1 {
+        font-size: 1.5rem;
+    }
+    .btn {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-right {
+        margin-top: 10px;
+    }
+}
